@@ -6,7 +6,7 @@ Keep one copy of this file per channel as `channel-bible.md` in the channel's pu
 - Channel name: Inspector Rocco · Instagram @rocco.investigates · TikTok @rocco.investigate · series tag #RoccoInvestigates
 - Posting slots: Monday–Friday 6:30 PM America/New_York (adjust from analytics)
 - Promise (one line): Short, funny stories that reveal how everyday things secretly work.
-- Voice: Kokoro `am_michael`, speed 1.18 (never change without the user's say-so)
+- Voice: Kokoro `af_heart`, speed 1.1, pause 0.08 (switched from am_michael at episode 3 for quality; never change without the user's say-so)
 
 ## Mascots (keep identical every episode)
 - Machine character: rounded cartoon machine with a dark face screen, white round eyes and a cyan mouth line. Moods: suspicious, shocked, happy, angry, eyes closed.

@@ -9,7 +9,7 @@ Produce a week of videos with this plugin and line them up in Buffer. Every vide
 
 ## 0. Load the channel state
 - The channel bible and finished videos live in the user's **public GitHub repo** recorded in the bible (`noahmatthewsams-a11y/rocco-videos`; files `channel-bible.md` and `videos/`). Attach it with `add_repo` (access `push`) and clone it. If the repo or GitHub connection is missing, continue making the videos but tell the user, in the final message, to connect GitHub in claude.ai settings and create the empty public repo; videos can't reach Buffer without a public link.
-- If no bible exists yet, create it from `${CLAUDE_PLUGIN_ROOT}/skills/make-short/references/channel-bible-template.md`, keeping these channel facts: host **Inspector Rocco** (gray cartoon raccoon, yellow hard hat), catchphrase "Case cracked.", series tag #RoccoInvestigates, voice Kokoro `am_michael` at 1.18.
+- If no bible exists yet, create it from `${CLAUDE_PLUGIN_ROOT}/skills/make-short/references/channel-bible-template.md`, keeping these channel facts: host **Inspector Rocco** (gray cartoon raccoon, yellow hard hat), catchphrase "Case cracked.", series tag #RoccoInvestigates, voice Kokoro `af_heart` at speed 1.1 (pause 0.08).
 - Read the bible's episode log, viewer votes and "What's working" before planning.
 
 ## 1. Plan the week (5 episodes unless the user says otherwise)

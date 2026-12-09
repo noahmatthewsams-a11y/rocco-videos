@@ -5,7 +5,7 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 ## Identity
 - Channel name / series tag: #NicheExplained
 - Promise (one line): Short, funny stories that reveal how everyday things secretly work.
-- Voice: Kokoro `am_michael`, speed 1.18 (never change without the user's say-so)
+- Voice: Kokoro `af_heart`, speed 1.1, pause 0.08 (switched from am_michael at episode 3 for quality; never change without the user's say-so)
 
 ## Mascots (keep identical every episode)
 - Machine character: rounded cartoon machine with a dark face screen, white round eyes and a cyan mouth line. Moods: suspicious, shocked, happy, angry, eyes closed.
@@ -35,6 +35,9 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-08 | How vending machines test coins | Can It Pass? | Cold open | 47 s | | | Pre-research cut; longer than the data favors |
 | 2 | 2026-12-08 | Are claw machines rigged? | Myth Court | Cold open + verdict | 32 s | | | First with Rocco; teased next case: crosswalk vs elevator button. File: videos/ep02-claw-machines-v2.mp4 · script episodes/ep02_claw_machines.py · retention check: no dead stretches |
+
+## House opener
+- Topic question first ("Ever wondered how X actually ...?"), then an instant surprising proof within 3 s.
 
 ## Viewer votes / requests
 - Ep. 3 vote: crosswalk button vs elevator "door close" button (count comments after posting).

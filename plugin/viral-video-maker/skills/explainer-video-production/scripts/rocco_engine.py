@@ -620,3 +620,98 @@ if __name__ == "__main__":
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
                     "-t", f"{TOTAL:.3f}", "-movflags", "+faststart", f"{BASE}/final.mp4"], check=True)
     print("done")
+
+
+# ---------- audio v2: polished voice, ducked music bed, softened SFX with room, stereo ----------
+def build_audio_v2(music_db=-19, duck=0.7, reverb_wet=0.16):
+    """Voice: soxr resample to 48 kHz, high-pass, de-mud, presence boost, de-ess, gentle compression.
+    Music: original warm bed (pads, bass, soft kick, shaker, pluck) in A minor, ducked under the voice.
+    SFX: the EVENTS cues, with a soft room reverb. Output: stereo float32 at BASE/mix_stereo.f32."""
+    from scipy.signal import lfilter, butter, fftconvolve
+    chain = ("aresample=48000:resampler=soxr,highpass=f=75,equalizer=f=220:t=q:w=1.2:g=-2.5,"
+             "equalizer=f=3000:t=q:w=1.0:g=3,equalizer=f=6000:t=q:w=1.4:g=1.5,deesser=i=0.35,"
+             "acompressor=threshold=0.12:ratio=3:attack=5:release=90:makeup=2")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{BASE}/narration.wav", "-af", chain, "-ac", "1",
+                    "-f", "f32le", f"{BASE}/voice_fx.f32"], check=True)
+    v = np.fromfile(f"{BASE}/voice_fx.f32", dtype=np.float32).astype(np.float64)
+    n = int(TOTAL * SR); voice = np.zeros(n); voice[:min(n, len(v))] = v[:n]
+    vr = np.sqrt(np.mean(voice[voice != 0] ** 2)) + 1e-9
+    # voice envelope for ducking (fast attack, slow release)
+    env = np.abs(voice); a_att, a_rel = 1 - np.exp(-1 / (0.01 * SR)), 1 - np.exp(-1 / (0.35 * SR))
+    e = np.zeros(n); acc = 0.
+    step = 240  # compute on 5 ms blocks for speed
+    blk = env[: n // step * step].reshape(-1, step).max(axis=1)
+    eb = np.zeros_like(blk)
+    for k, x in enumerate(blk):
+        acc += (x - acc) * (0.6 if x > acc else 0.02); eb[k] = acc
+    e[: len(eb) * step] = np.repeat(eb, step); e /= (e.max() + 1e-9)
+    duck_gain = 1 - duck * np.clip(e * 2.2, 0, 1)
+
+    def lp(x, fc, order=2): b, a = butter(order, fc / (SR / 2)); return lfilter(b, a, x)
+    def hp(x, fc, order=2): b, a = butter(order, fc / (SR / 2), "high"); return lfilter(b, a, x)
+    t_all = np.arange(n) / SR
+    bpm = 96; beat = 60 / bpm; bar = 4 * beat
+    prog = [(57, [57, 60, 64]), (53, [53, 57, 60]), (48, [48, 52, 55]), (55, [55, 59, 62])]  # Am F C G (MIDI)
+    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+    L = np.zeros(n); Rr = np.zeros(n)
+    rng = np.random.default_rng(7)
+    b_idx = 0; tb = 0.
+    while tb < TOTAL:
+        root, chord = prog[b_idx % 4]; i0 = int(tb * SR); i1 = min(n, int((tb + bar) * SR)); seg_t = np.arange(i1 - i0) / SR
+        envp = np.minimum(1, seg_t / 0.25) * np.minimum(1, (bar - seg_t) / 0.3)
+        for m in chord:
+            f = hz(m + 12)
+            for det, ch in ((-0.004, L), (0.004, Rr)):
+                ph = 2 * np.pi * f * (1 + det) * seg_t
+                ch[i0:i1] += (2 * ((ph / (2 * np.pi)) % 1) - 1) * envp * 0.05
+        bass = np.sin(2 * np.pi * hz(root - 12) * seg_t) * np.minimum(1, seg_t / .02) * np.exp(-seg_t * 1.2) * 0.35
+        L[i0:i1] += bass; Rr[i0:i1] += bass
+        for q in range(8):  # pluck arpeggio, alternating pan
+            ts = tb + q * beat / 2; j0 = int(ts * SR); j1 = min(n, j0 + int(0.4 * SR))
+            if j0 >= n: break
+            st = np.arange(j1 - j0) / SR; note = chord[q % 3] + 24
+            pl = np.sin(2 * np.pi * hz(note) * st) * np.exp(-st * 9) * 0.06
+            (L if q % 2 == 0 else Rr)[j0:j1] += pl; (Rr if q % 2 == 0 else L)[j0:j1] += pl * 0.5
+        for q in range(4):  # soft kick on 1 and 3, shaker on 8ths
+            ts = tb + q * beat; j0 = int(ts * SR)
+            if j0 >= n: break
+            if q % 2 == 0:
+                j1 = min(n, j0 + int(0.3 * SR)); st = np.arange(j1 - j0) / SR
+                k_ = np.sin(2 * np.pi * (50 + 60 * np.exp(-st * 30)) * st) * np.exp(-st * 10) * 0.5
+                L[j0:j1] += k_; Rr[j0:j1] += k_
+            for h in (0, .5):
+                h0 = int((ts + h * beat) * SR); h1 = min(n, h0 + int(0.06 * SR))
+                if h0 >= n: break
+                sh = rng.uniform(-1, 1, h1 - h0) * np.exp(-np.arange(h1 - h0) / SR * 60) * 0.05
+                Rr[h0:h1] += sh; L[h0:h1] += sh * 0.6
+        tb += bar; b_idx += 1
+    L = lp(L, 5000); Rr = lp(Rr, 5000)
+    mus_rms = np.sqrt(np.mean((L ** 2 + Rr ** 2) / 2)) + 1e-9
+    g = vr * 10 ** (music_db / 20) / mus_rms
+    L *= g * duck_gain; Rr *= g * duck_gain
+    # SFX bus (softened buzz) with a small room
+    sfx = np.zeros(n); cache = {}
+    soft = {"buzz": lambda: (np.sin(2 * np.pi * np.cumsum(np.linspace(330, 220, int(.45 * SR))) / SR)
+                             * np.exp(-np.arange(int(.45 * SR)) / SR * 4) * .6)}
+    for i, evs in EVENTS.items():
+        if i >= len(BOUNDS): continue
+        t0 = BOUNDS[i][0] / FPS
+        for dt, name in evs:
+            x = cache.setdefault(name, (soft.get(name) or SFX[name])())
+            at = int((t0 + dt) * SR); e_ = min(n, at + len(x))
+            if at < n: sfx[at:e_] += x[:e_ - at] * GAIN[name] * vr / .1 * 0.8
+    sfx = hp(lp(sfx, 9000), 60)
+    ir_n = int(0.5 * SR); ir = rng.normal(0, 1, ir_n) * np.exp(-np.arange(ir_n) / SR * 9); ir = lp(ir, 4000); ir /= np.sqrt(np.sum(ir ** 2))
+    wet = fftconvolve(sfx, ir)[:n] * reverb_wet
+    sL = sfx + wet * 1.0; sR = sfx + np.roll(wet, int(0.011 * SR))
+    outL = voice + L + sL; outR = voice + Rr + sR
+    peak = max(np.max(np.abs(outL)), np.max(np.abs(outR)), 1e-9)
+    outL = np.tanh(outL / peak * 1.1) * .9; outR = np.tanh(outR / peak * 1.1) * .9
+    np.stack([outL, outR], axis=1).astype(np.float32).tofile(f"{BASE}/mix_stereo.f32")
+
+def mux_final_v2(out_name="final.mp4"):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{BASE}/scenes/list.txt",
+                    "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", f"{BASE}/mix_stereo.f32", "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
+                    "-af", "loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=0.79:level=false",
+                    "-t", f"{TOTAL:.3f}", "-movflags", "+faststart", f"{BASE}/{out_name}"], check=True)

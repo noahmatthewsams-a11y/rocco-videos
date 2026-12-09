@@ -33,7 +33,7 @@ Data from 2.4M TikToks: videos that talk the whole way through perform worst; 16
 
 ## Hook rules
 - Spoken hook under 12 words. On-screen hook text under 8 words, different wording from the spoken line.
-- Write 3 hook options using different types from `references/hook-formulas.md`; recommend one.
+- Write 3 hook options using different types from `references/hook-formulas.md`; recommend one. Default to the channel's house opener (topic question + instant surprising proof) unless another type is clearly stronger.
 - Promise only what the video delivers. No clickbait the script can't pay off.
 
 ## Entertainment and retention rules (every script)

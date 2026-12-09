@@ -10,7 +10,7 @@ from kokoro_onnx import Kokoro
 ap = argparse.ArgumentParser()
 ap.add_argument("--text-file", required=True)
 ap.add_argument("--out", required=True)
-ap.add_argument("--voice", default="am_michael")
+ap.add_argument("--voice", default="af_heart")
 ap.add_argument("--speed", type=float, default=1.1)
 ap.add_argument("--models", default=os.path.expanduser("~/.cache/kokoro-onnx"))
 ap.add_argument("--pause", type=float, default=0.12)

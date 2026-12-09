@@ -17,7 +17,7 @@ Run these stages in order. Each has its own skill in this plugin; load it with t
 4. **Script** → `hook-and-script`. Write 3 hooks, choose the best, and write the script to the blueprint. Write it for an AI voice: short sentences, numbers spelled the way they are said.
 5. **Fact-check** → `fact-check`. Verify every claim. Fix or cut anything that fails. Never skip.
 6. **Score** → `virality-analyzer` (score a draft). Below 50/70 or any slop-check failure, rewrite the weakest parts once, then continue.
-7. **Voice** → `voiceover`. Generate narration with the channel voice (Kokoro `am_michael`, speed 1.18, pause 0.07), then snap captions to the real words with `align_words.py`.
+7. **Voice** → `voiceover`. Generate narration with the channel voice (Kokoro `af_heart`, speed 1.1, pause 0.08), then snap captions to the real words with `align_words.py`.
 8. **Video** → `explainer-video-production`. Build the 1080×1920 video timed to the narration with the Rocco engine.
 9. **Retention QA** → run `retention_check.py` on the final video and fix every STATIC flag; run speech-to-text on the final mix and move any sound effect that hides a word; look at frame 1, one mid frame and the last frame (must match frame 1 for the loop). Never deliver a video with open flags.
 10. **Post** → `publish-pack`. Titles, captions and hashtags for each platform.

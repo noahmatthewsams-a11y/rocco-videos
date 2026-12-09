@@ -330,13 +330,10 @@ if __name__ == "__main__":
             f0, f1 = R.BOUNDS[i]; f = f0 if i == 0 else min(f1 - 1, f0 + int((f1 - f0) * .6))
             frame(f, i).save(f"{BASE}/stills/s{i:02d}.jpg", quality=85)
         sys.exit()
-    R.build_audio()
+    R.build_audio_v2()
     from multiprocessing import Pool
     with Pool(2) as pool: list(pool.imap_unordered(R.render_scene, range(N)))
     with open(f"{BASE}/scenes/list.txt", "w") as fh:
         for i in range(N): fh.write(f"file 's{i:02d}.mp4'\n")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{BASE}/scenes/list.txt",
-                    "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", f"{BASE}/mix.f32", "-map", "0:v", "-map", "1:a",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
-                    "-t", f"{R.TOTAL:.3f}", "-movflags", "+faststart", f"{BASE}/final.mp4"], check=True)
+    R.mux_final_v2()
     print("done")

@@ -14,7 +14,7 @@ pause, and writes:
 
 Usage:
   python3 voiceover.py --text-file script.txt --out narration --engine auto \
-      --voice am_michael --speed 1.1
+      --voice af_heart --speed 1.1
   python3 voiceover.py --list-voices
 """
 import argparse
@@ -29,7 +29,8 @@ import tempfile
 import wave
 
 KOKORO_VOICES = {
-    "am_michael": "US male, warm and confident (default)",
+    "af_heart": "US female, natural; channel voice (default, Kokoro grade A)",
+    "am_michael": "US male, warm and confident",
     "am_adam": "US male, deeper",
     "am_fenrir": "US male, energetic",
     "af_heart": "US female, natural and friendly",
@@ -88,7 +89,7 @@ def engine_available(name):
 class Kokoro:
     def __init__(self, voice, speed):
         from kokoro import KPipeline
-        self.voice = voice if voice in KOKORO_VOICES or "_" in voice else "am_michael"
+        self.voice = voice if voice in KOKORO_VOICES or "_" in voice else "af_heart"
         lang = "b" if self.voice.startswith("b") else "a"
         self.pipe = KPipeline(lang_code=lang)
         self.speed = speed
@@ -163,7 +164,7 @@ def main():
     ap.add_argument("--text")
     ap.add_argument("--out", default="narration")
     ap.add_argument("--engine", default="auto", choices=["auto", "kokoro", "edge", "espeak"])
-    ap.add_argument("--voice", default="am_michael")
+    ap.add_argument("--voice", default="af_heart")
     ap.add_argument("--speed", type=float, default=1.1, help="1.0 = normal; 1.1 suits Shorts")
     ap.add_argument("--words-per-caption", type=int, default=3)
     ap.add_argument("--list-voices", action="store_true")
