@@ -1,0 +1,19 @@
+Ever wondered how refs know if the ball crossed the line?
+Almost all the way in, and still no goal.
+And the referee's watch already knew.
+Can It Pass? Goal line test. <<0.4>>
+The rule: the whole ball must cross the whole line.
+Test one: on the line.
+Fail.
+Test two: mostly over.
+Fail. <<0.3>>
+Test three: all the way over.
+Pass!
+The judges? Seven cameras per goal.
+They pin the ball from every side.
+Now, that watch.
+Within one second, it buzzes the referee's wrist.
+Only the officials get the signal.
+Tomorrow: can a photo unlock your phone?
+Case cracked.
+So... is this ball in?
