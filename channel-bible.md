@@ -13,6 +13,10 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 - Catchphrase (said once per video, same words every time): "Case cracked."
 - Sign-off sound: rising 4-note arpeggio (C-E-G-C) jingle on "Case cracked."
 
+## Where things live
+- Repo: noahmatthewsams-a11y/rocco-videos (public) · videos/ = finished MP4s · episodes/ = each episode's render script and narration
+- Buffer: TikTok channel 6b18dfaf5ead0a865d66c9c1 (@rocco.investigate), Instagram channel 6b18dd525ead0a865d66bba3 (@rocco.investigates)
+
 ## Look
 - Palette: deep purple-to-navy gradient, yellow #FFCC33 highlights, cyan #40D6FF, pink #FF5CAA, green #34E68C, red #FF4858.
 - Font: Inter ExtraBold. Captions: 3-word pop captions, active word yellow.
@@ -30,7 +34,7 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 | # | Date | Topic | Segment | Hook type | Length | Views 48h (YT/TT/IG) | Avg % viewed | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-08 | How vending machines test coins | Can It Pass? | Cold open | 47 s | | | Pre-research cut; longer than the data favors |
-| 2 | 2026-12-08 | Are claw machines rigged? | Myth Court | Cold open + verdict | 32 s | | | First with Rocco; teased next case: crosswalk vs elevator button. File: videos/ep02-claw-machines.mp4 |
+| 2 | 2026-12-08 | Are claw machines rigged? | Myth Court | Cold open + verdict | 32 s | | | First with Rocco; teased next case: crosswalk vs elevator button. File: videos/ep02-claw-machines-v2.mp4 · script episodes/ep02_claw_machines.py · retention check: no dead stretches |
 
 ## Viewer votes / requests
 - Ep. 3 vote: crosswalk button vs elevator "door close" button (count comments after posting).
