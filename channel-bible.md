@@ -36,20 +36,22 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-08 | How vending machines test coins | Can It Pass? | Cold open | 47 s | | | Pre-research cut; longer than the data favors |
 | 2 | 2026-12-08 | Are claw machines rigged? | Myth Court | Cold open + verdict | 32 s | | | First with Rocco; teased next case: crosswalk vs elevator button. File: videos/ep02-claw-machines-v2.mp4 · script episodes/ep02_claw_machines.py · retention check: no dead stretches |
-| 3 | 2026-12-10 (Thu, scheduled) | How Krillion gets its answers | — | House opener (question + proof) | ~39 s | | | First with af_heart voice, v2 audio and house opener. File: videos/ep03-krillion-v2.mp4 · script episodes/ep03_krillion.py · Buffer scheduled TT 6b18edad9deff8d778f11ada, IG 6b18edad9deff8d778f11a42 (logged by the Dec 9 weekly run) |
-| 4 | 2026-12-14 (Mon, scheduled) | Do crosswalk buttons do anything? | Myth Court | House opener | 35.0 s | | | Answers the Ep. 2 vote (crosswalk). videos/ep04-crosswalk-button.mp4 · Buffer scheduled TT 6b1979e572e5db6bb91101c4, IG 6b1979e5a8fc8e54a0584485 |
-| 5 | 2026-12-15 (Tue, scheduled) | What keeps the waves inside your microwave? (door mesh) | Inside Cam | House opener | 31.6 s | | | videos/ep05-microwave-mesh.mp4 · Buffer scheduled TT 6b1979e63e69ce880e2d3ecc, IG 6b1979e70ec17deb39e9dcd9 |
-| 6 | 2026-12-16 (Wed, scheduled) | Where does your suitcase go? (bag sorting) | POV: You're a ___ | House opener | 34.2 s | | | videos/ep06-suitcase-pov.mp4 · Buffer scheduled TT 6b1979e73e69ce880e2d3fba, IG 6b1979e8a8fc8e54a05845df |
-| 7 | 2026-12-17 (Thu, scheduled) | How do refs know the ball crossed? (goal-line tech) | Can It Pass? | House opener | 33.3 s | | | videos/ep07-goal-line.mp4 · Buffer scheduled TT 6b1979e83e69ce880e2d407c, IG 6b1979e93e69ce880e2d411b |
-| 8 | 2026-12-18 (Fri, scheduled) | Can a printed photo unlock a phone? | Myth Court | House opener | 34.6 s | | | Asks the vote for Mon Dec 21. videos/ep08-photo-unlock.mp4 · Buffer scheduled TT 6b1979ea3e69ce880e2d4179, IG 6b1979eaeeaf35d333d8613f |
+| 3 | 2026-12-10 (Thu, posted) | How Krillion gets its answers | — | House opener (question + proof) | ~39 s | | | First with af_heart voice, v2 audio and house opener. File: videos/ep03-krillion-v2.mp4 · script episodes/ep03_krillion.py · Buffer posted TT 6b18edad9deff8d778f11ada, IG 6b18edad9deff8d778f11a42 (logged by the Dec 9 weekly run) |
+| 4 | 2026-12-12 (Sat, scheduled) | Do crosswalk buttons do anything? | Myth Court | House opener | 35.0 s | | | Answers the Ep. 2 vote (crosswalk). videos/ep04-crosswalk-button.mp4 · Buffer scheduled TT 6b1979e572e5db6bb91101c4, IG 6b1979e5a8fc8e54a0584485 |
+| 5 | 2026-12-13 (Sun, scheduled) | What keeps the waves inside your microwave? (door mesh) | Inside Cam | House opener | 31.6 s | | | videos/ep05-microwave-mesh.mp4 · Buffer scheduled TT 6b1979e63e69ce880e2d3ecc, IG 6b1979e70ec17deb39e9dcd9 |
+| 6 | 2026-12-14 (Mon, scheduled) | Where does your suitcase go? (bag sorting) | POV: You're a ___ | House opener | 34.2 s | | | videos/ep06-suitcase-pov.mp4 · Buffer scheduled TT 6b1979e73e69ce880e2d3fba, IG 6b1979e8a8fc8e54a05845df |
+| 7 | 2026-12-15 (Tue, scheduled) | How do refs know the ball crossed? (goal-line tech) | Can It Pass? | House opener | 33.3 s | | | videos/ep07-goal-line.mp4 · Buffer scheduled TT 6b1979e83e69ce880e2d407c, IG 6b1979e93e69ce880e2d411b |
+| 8 | 2026-12-16 (Wed, scheduled) | Can a printed photo unlock a phone? | Myth Court | House opener | 34.6 s | | | Asks the vote for Mon Dec 21. videos/ep08-photo-unlock.mp4 · Buffer scheduled TT 6b1979ea3e69ce880e2d4179, IG 6b1979eaeeaf35d333d8613f |
 
 ## House opener
 - Topic question first ("Ever wondered how X actually ...?"), then an instant surprising proof within 3 s.
 
+- 2026-12-11: Noah moved Ep. 4–8 up to post daily Sat Dec 12 – Wed Dec 16, 6:30 PM ET (was Mon–Fri Dec 14–18).
+
 ## Viewer votes / requests
 - Ep. 3 vote: crosswalk button vs elevator "door close" button (count comments after posting).
-  - Answered by Ep. 4 (Mon Dec 14, crosswalk). Comments couldn't be counted before the batch was built (Ep. 2 posts Dec 9), so Monday took the option teased first; elevator moved into the next vote.
-- Ep. 8 vote (for Mon Dec 21): elevator "door close" button vs self-checkout scale (count comments after posting).
+  - Answered by Ep. 4 (Sat Dec 12, crosswalk). Comments couldn't be counted before the batch was built (Ep. 2 posts Dec 9), so Monday took the option teased first; elevator moved into the next vote.
+- Ep. 8 vote (posts Wed Dec 16; answer in the next batch): elevator "door close" button vs self-checkout scale (count comments after posting).
 
 ## What's working (update weekly)
 - Double down on: …
