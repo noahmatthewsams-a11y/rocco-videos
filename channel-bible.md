@@ -35,24 +35,31 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 | # | Date | Topic | Segment | Hook type | Length | Views 48h (YT/TT/IG) | Avg % viewed | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-08 | How vending machines test coins | Can It Pass? | Cold open | 47 s | | | Pre-research cut; longer than the data favors |
-| 2 | 2026-12-08 | Are claw machines rigged? | Myth Court | Cold open + verdict | 32 s | | | First with Rocco; teased next case: crosswalk vs elevator button. File: videos/ep02-claw-machines-v2.mp4 · script episodes/ep02_claw_machines.py · retention check: no dead stretches |
-| 3 | 2026-12-10 (Thu, posted) | How Krillion gets its answers | — | House opener (question + proof) | ~39 s | | | First with af_heart voice, v2 audio and house opener. File: videos/ep03-krillion-v2.mp4 · script episodes/ep03_krillion.py · Buffer posted TT 6b18edad9deff8d778f11ada, IG 6b18edad9deff8d778f11a42 (logged by the Dec 9 weekly run) |
-| 4 | 2026-12-12 (Sat, scheduled) | Do crosswalk buttons do anything? | Myth Court | House opener | 35.0 s | | | Answers the Ep. 2 vote (crosswalk). videos/ep04-crosswalk-button.mp4 · Buffer scheduled TT 6b1979e572e5db6bb91101c4, IG 6b1979e5a8fc8e54a0584485 |
-| 5 | 2026-12-13 (Sun, scheduled) | What keeps the waves inside your microwave? (door mesh) | Inside Cam | House opener | 31.6 s | | | videos/ep05-microwave-mesh.mp4 · Buffer scheduled TT 6b1979e63e69ce880e2d3ecc, IG 6b1979e70ec17deb39e9dcd9 |
-| 6 | 2026-12-14 (Mon, scheduled) | Where does your suitcase go? (bag sorting) | POV: You're a ___ | House opener | 34.2 s | | | videos/ep06-suitcase-pov.mp4 · Buffer scheduled TT 6b1979e73e69ce880e2d3fba, IG 6b1979e8a8fc8e54a05845df |
-| 7 | 2026-12-15 (Tue, scheduled) | How do refs know the ball crossed? (goal-line tech) | Can It Pass? | House opener | 33.3 s | | | videos/ep07-goal-line.mp4 · Buffer scheduled TT 6b1979e83e69ce880e2d407c, IG 6b1979e93e69ce880e2d411b |
-| 8 | 2026-12-16 (Wed, scheduled) | Can a printed photo unlock a phone? | Myth Court | House opener | 34.6 s | | | Asks the vote for Mon Dec 21. videos/ep08-photo-unlock.mp4 · Buffer scheduled TT 6b1979ea3e69ce880e2d4179, IG 6b1979eaeeaf35d333d8613f |
+| 2 | 2026-12-08 | Are claw machines rigged? | Myth Court | Cold open + verdict | 32 s | — / 145 / 133 (as of Dec 20) | | First with Rocco; teased next case: crosswalk vs elevator button. File: videos/ep02-claw-machines-v2.mp4 · script episodes/ep02_claw_machines.py · retention check: no dead stretches |
+| 3 | 2026-12-10 (Thu, posted) | How Krillion gets its answers | — | House opener (question + proof) | ~39 s | — / 1,086 / 1,490 (as of Dec 20) | | First with af_heart voice, v2 audio and house opener. File: videos/ep03-krillion-v2.mp4 · script episodes/ep03_krillion.py · Buffer posted TT 6b18edad9deff8d778f11ada, IG 6b18edad9deff8d778f11a42 (logged by the Dec 9 weekly run) |
+| 4 | 2026-12-12 (Sat, posted) | Do crosswalk buttons do anything? | Myth Court | House opener | 35.0 s | — / 94 / 201 (as of Dec 20) | | Answers the Ep. 2 vote (crosswalk). videos/ep04-crosswalk-button.mp4 · Buffer posted TT 6b1979e572e5db6bb91101c4, IG 6b1979e5a8fc8e54a0584485 |
+| 5 | 2026-12-13 (Sun, posted) | What keeps the waves inside your microwave? (door mesh) | Inside Cam | House opener | 31.6 s | — / 97 / 354 (as of Dec 20) | | videos/ep05-microwave-mesh.mp4 · Buffer posted TT 6b1979e63e69ce880e2d3ecc, IG 6b1979e70ec17deb39e9dcd9 |
+| 6 | 2026-12-14 (Mon, posted) | Where does your suitcase go? (bag sorting) | POV: You're a ___ | House opener | 34.2 s | — / failed / 147 (as of Dec 20) | | videos/ep06-suitcase-pov.mp4 · Buffer posted TT 6b1979e73e69ce880e2d3fba (FAILED on TikTok: Buffer "unknown error", never posted), IG 6b1979e8a8fc8e54a05845df |
+| 7 | 2026-12-15 (Tue, posted) | How do refs know the ball crossed? (goal-line tech) | Can It Pass? | House opener | 33.3 s | — / 885 / 1,339 (as of Dec 20) | | videos/ep07-goal-line.mp4 · Buffer posted TT 6b1979e83e69ce880e2d407c, IG 6b1979e93e69ce880e2d411b |
+| 8 | 2026-12-16 (Wed, posted) | Can a printed photo unlock a phone? | Myth Court | House opener | 34.6 s | — / 171 / 135 (as of Dec 20) | | Asks the vote for Mon Dec 21. videos/ep08-photo-unlock.mp4 · Buffer posted TT 6b1979ea3e69ce880e2d4179, IG 6b1979eaeeaf35d333d8613f |
 | 9 | 2026-12-21 (Mon, draft) | Does the elevator "door close" button do anything? | Myth Court | House opener | 34.4 s | | | Answers the Ep. 8 vote (elevator). Verdict "Mostly fake"; payoff: firefighters. videos/ep09-elevator-button.mp4 · Buffer draft TT 6b1eede64e5641fbccde2e91, IG 6b1eede7cc218f1d97c2dd24 |
 | 10 | 2026-12-22 (Tue, draft) | Why do UPS trucks almost never turn left? | POV: You're a ___ | House opener | 31.6 s | | | Generic purple van, no UPS marks. videos/ep10-no-left-turns.mp4 · Buffer draft TT 6b1eede857640054289696ec, IG 6b1eede84e5641fbccde2ea5 |
 | 11 | 2026-12-23 (Wed, draft) | Why doesn't one dead bulb kill your Christmas lights? (shunt) | Inside Cam | House opener | 32.4 s | | | videos/ep11-christmas-lights.mp4 · Buffer draft TT 6b1eede8409ff957988ae084, IG 6b1eede957640054289696f5 |
 | 12 | 2026-12-24 (Thu, draft) | How do pro soccer pitches survive the snow? | Can It Pass? | House opener | 33.1 s | | | Soccer edge. videos/ep12-snowy-pitch.mp4 · Buffer draft TT 6b1eede957640054289696f8, IG 6b1eedeabee0e9daaefb8cbe |
 | 13 | 2026-12-25 (Fri, draft) | How do receipts print with no ink? | Satisfying Mode | House opener | 21.3 s | | | First Satisfying Mode. Asks the vote for Mon Dec 28. videos/ep13-receipt-no-ink.mp4 · Buffer draft TT 6b1eedea4e5641fbccde32f5, IG 6b1eedea4e5641fbccde32f6 |
+| 14 | 2026-12-28 (Mon, draft) | How does self-checkout know what you bagged? | Inside Cam | House opener | 29.8 s | | | Answers the Ep. 13 vote's first option (self-checkout scale). videos/ep14-self-checkout.mp4 · Buffer draft TT 6b282a608a72b0de190705cb, IG 6b282a611ade8fa540ba0c9b |
+| 15 | 2026-12-29 (Tue, draft) | Where do returned gifts really go? | POV: You're a ___ | House opener | 33.2 s | | | videos/ep15-returned-gifts.mp4 · Buffer draft TT 6b282a610a2e7b2b428ec03c, IG 6b282a610a2e7b2b428ec03d |
+| 16 | 2026-12-30 (Wed, draft) | Why does the World Cup ball need charging? | Myth Court | House opener | 31.4 s | | | Soccer edge. Verdict "Guilty" (of spying). videos/ep16-charged-ball.mp4 · Buffer draft TT 6b282a628a72b0de190707cf, IG 6b282a630a2e7b2b428ec093 |
+| 17 | 2026-12-31 (Thu, draft) | How do fireworks draw a heart? | Satisfying Mode | House opener | 27.5 s | | | New Year's Eve. videos/ep17-firework-heart.mp4 · Buffer draft TT 6b282a631ade8fa540ba1414, IG 6b282a648a72b0de19070e28 |
+| 18 | 2027-01-01 (Fri, draft) | How does your watch see your heartbeat? (banana test) | Can It Pass? | House opener | 34.6 s | | | Asks the vote for Mon Jan 4. videos/ep18-banana-pulse.mp4 · Buffer draft TT 6b282a64c7a6e541bd5b4acc, IG 6b282a650a2e7b2b428ec403 |
 
 ## House opener
 - Topic question first ("Ever wondered how X actually ...?"), then an instant surprising proof within 3 s.
 
 - 2026-12-11: Noah moved Ep. 4–8 up to post daily Sat Dec 12 – Wed Dec 16, 6:30 PM ET (was Mon–Fri Dec 14–18).
 - 2026-12-13 weekly run: Ep. 9–13 made for Mon Dec 21 – Fri Dec 25 (Ep. 8 promises "next Monday" = Dec 21) and saved in Buffer as drafts awaiting Noah's approval. Thu Dec 17 and Fri Dec 18 have no post. Plan: episodes/week-2026-12-21-plan.md.
+- 2026-12-20 weekly run: Dec 21–25 (Ep. 9–13) was already made and still waiting as drafts, so this run made Ep. 14–18 for Mon Dec 28 – Fri Jan 1, saved as Buffer drafts awaiting Noah's approval. Plan: episodes/week-2026-12-28-plan.md.
+- Shared episode code: since Ep. 14, scripts import `episodes/rocco_kit.py` (house box, badge, faces, captions, camera, common sounds) and only draw their own scenes.
 - Voice tooling: `pip install kokoro` fails (spacy build), so narration uses kokoro-onnx (`voiceover_onnx.py`), same af_heart voice.
 
 ## Viewer votes / requests
@@ -61,7 +68,9 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 - Ep. 8 vote (posts Wed Dec 16; answer in the next batch): elevator "door close" button vs self-checkout scale (count comments after posting).
   - Answered by Ep. 9 (Mon Dec 21, elevator). Comments couldn't be counted before the batch was built (Ep. 8 posts Dec 16), so Monday took the option teased first; self-checkout scale moved into the next vote.
 - Ep. 13 vote (posts Fri Dec 25; answer Mon Dec 28): self-checkout scale vs hotel key card (count comments after posting).
+  - Answered by Ep. 14 (Mon Dec 28, self-checkout). Built before Ep. 13 posted, so it took the option teased first; hotel key card moved into the next vote.
+- Ep. 18 vote (posts Fri Jan 1; answer Mon Jan 4): hotel key card vs noise-cancelling headphones (count comments after posting). No post had a comment as of Dec 20, so don't say "you voted" unless comments show it.
 
 ## What's working (update weekly)
-- Double down on: …
-- Stop doing: …
+- Double down on: soccer (Ep. 7 goal line: 885 TikTok / 1,339 Instagram) and app/game secrets (Ep. 3 Krillion: 1,086 / 1,490). Everything else so far is 94–354 views. Early, small sample (Dec 20).
+- Stop doing: nothing proven yet. Votes get no comments so far; test a stronger ask.
