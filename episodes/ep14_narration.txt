@@ -1,0 +1,18 @@
+Ever wondered how self-checkout knows what you bagged?
+Scan the gum.
+Bag the steak.
+Busted. <<0.4>>
+Inside Cam found the snitch.
+And it might be learning from you.
+It's the shelf.
+Under your bags, there's a scale.
+Every product has an expected weight on file.
+Match? Keep going.
+Too heavy? Too light? Never scanned?
+Unexpected item. <<0.6>>
+Now, how it learns.
+On some systems, shoppers' scans update the weight on file.
+You're training the snitch.
+Tomorrow: where your returned gifts really go.
+Case cracked.
+Now... what's in the bag?
