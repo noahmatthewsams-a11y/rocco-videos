@@ -50,6 +50,8 @@ Use the first option that is available, in this order:
 - **Audio:** always finish with `R.build_audio_v2()` then `R.mux_final_v2()` (as the example does): polished voice chain (48 kHz soxr resample, de-mud, presence boost, de-ess, compression), an original warm music bed that ducks under the voice, softened sound effects with a small room, stereo, −14 LUFS with peaks at −2 dB. Check with `ffmpeg -i final.mp4 -af ebur128=peak=true -f null -`.
 - `retention_check.py`: **required before delivery.** `python3 retention_check.py <dir>/final.mp4 <dir>/narration.timings.json` prints a second-by-second picture-change bar and flags STATIC stretches (no visible change for over 2 s, captions excluded), SILENT gaps and long caption gaps. Fix every STATIC flag (add a beat: punch zoom, x-ray inset, counter, reaction, pop-in) and re-render until it reports no dead stretches. Planned sound-only beats may show as caption gaps; that's fine.
 
+- **Optional AI background plates** (`open-generative-ai` skill, free local path only unless the user agrees to pay): an establishing environment (stadium, street, store) generated with `scripts/sd_plate.py`, graded to the palette, blurred and drifted slowly behind the code-drawn scene. Never for Rocco, the machine character, people, logos or anything presented as real. Log each plate's prompt in the weekly plan.
+
 ## Audio
 
 - Narration comes from the `voiceover` skill: use its `narration.wav` as the audio track, its `.srt` for burned-in captions, and its `.timings.json` to time each diagram step to the sentence that describes it. The user does not record anything.

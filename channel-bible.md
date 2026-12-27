@@ -52,6 +52,7 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 | 16 | 2026-12-30 (Wed, scheduled) | Why does the World Cup ball need charging? | Myth Court | House opener | 31.4 s | | | Soccer edge. Verdict "Guilty" (of spying). videos/ep16-charged-ball.mp4 · Buffer scheduled TT 6b282a628a72b0de190707cf, IG 6b282a630a2e7b2b428ec093 |
 | 17 | 2026-12-31 (Thu, scheduled) | How do fireworks draw a heart? | Satisfying Mode | House opener | 27.5 s | | | New Year's Eve. videos/ep17-firework-heart.mp4 · Buffer scheduled TT 6b282a631ade8fa540ba1414, IG 6b282a648a72b0de19070e28 |
 | 18 | 2027-01-01 (Fri, scheduled) | How does your watch see your heartbeat? (banana test) | Can It Pass? | House opener | 34.6 s | | | Asks the vote for Mon Jan 4. videos/ep18-banana-pulse.mp4 · Buffer scheduled TT 6b282a64c7a6e541bd5b4acc, IG 6b282a650a2e7b2b428ec403 |
+| 19 | 2027-01-02 (Sat, made, awaiting approval) | How does the referee's vanishing spray vanish? | POV: You're a ___ | House opener | 33.7 s | | | Soccer edge. First AI background plate (open-generative-ai, free local SD 1.5). videos/ep19-vanishing-spray.mp4 |
 
 ## House opener
 - Topic question first ("Ever wondered how X actually ...?"), then an instant surprising proof within 3 s.
@@ -60,6 +61,7 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 - 2026-12-13 weekly run: Ep. 9–13 made for Mon Dec 21 – Fri Dec 25 (Ep. 8 promises "next Monday" = Dec 21) and saved in Buffer as drafts awaiting Noah's approval. Thu Dec 17 and Fri Dec 18 have no post. Plan: episodes/week-2026-12-21-plan.md.
 - 2026-12-20 weekly run: Dec 21–25 (Ep. 9–13) was already made and still waiting as drafts, so this run made Ep. 14–18 for Mon Dec 28 – Fri Jan 1, saved as Buffer drafts awaiting Noah's approval. Plan: episodes/week-2026-12-28-plan.md.
 - 2026-12-20: Noah approved Ep. 9–18; all 20 Buffer posts (TikTok + Instagram) scheduled for their planned 6:30 PM ET slots, Dec 21 – Jan 1. Both channels are at the free plan's 10-post limit until posts go out.
+- 2026-12-26: Noah added the open-generative-ai skill (plugin v1.2.0) and asked to up the game; Ep. 19 made as an extra soccer case for Sat Jan 2 (not in Buffer yet). Free local AI plates take ~8–11 min each on 2 CPU cores; use one or two per episode at most.
 - Shared episode code: since Ep. 14, scripts import `episodes/rocco_kit.py` (house box, badge, faces, captions, camera, common sounds) and only draw their own scenes.
 - Voice tooling: `pip install kokoro` fails (spacy build), so narration uses kokoro-onnx (`voiceover_onnx.py`), same af_heart voice.
 
@@ -73,5 +75,5 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 - Ep. 18 vote (posts Fri Jan 1; answer Mon Jan 4): hotel key card vs noise-cancelling headphones (count comments after posting). No post had a comment as of Dec 20, so don't say "you voted" unless comments show it.
 
 ## What's working (update weekly)
-- Double down on: soccer (Ep. 7 goal line: 885 TikTok / 1,339 Instagram) and app/game secrets (Ep. 3 Krillion: 1,086 / 1,490). Everything else so far is 94–354 views. Early, small sample (Dec 20).
-- Stop doing: nothing proven yet. Votes get no comments so far; test a stronger ask.
+- Double down on: soccer and transport (goal line 1,340 IG / 1,049 TT; snowy pitch 1,380 IG; UPS 1,282 IG / 462 TT) and app/game secrets (Krillion 1,491 IG / 1,104 TT). Most other topics: 100–400. Average watch time 6–19 s, so hook and first 5 s carry the video (as of Dec 26).
+- Stop doing: Satisfying Mode as a full episode (receipts 157 IG / 197 TT, 6–8 s watched). Votes still get zero comments; try a yes/no debate question instead ("Should FIFA pay up?").

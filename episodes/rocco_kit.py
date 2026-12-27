@@ -177,7 +177,8 @@ def badge(d, cx, cy, sc, txt, unlock=0.):
 
 def frame(f, i):
     t = f / FPS; b = R.BOUNDS[i]; lt = t - b[0] / FPS; dur = (b[1] - b[0]) / FPS; last = R.N - 1
-    img = R.background().copy(); d = ImageDraw.Draw(img)
+    bg = C["bg"](i, t) if C.get("bg") else None   # optional per-scene background (e.g. an AI plate), 2x size
+    img = bg.copy() if bg is not None else R.background().copy(); d = ImageDraw.Draw(img)
     for k in range(14):
         random.seed(k * 13)
         x = (random.uniform(0, W) + t * random.uniform(-15, 15)) % W; y = (random.uniform(0, H) - t * random.uniform(10, 40)) % H
@@ -238,8 +239,8 @@ R.SFX.update({"jingle": _jingle, "fanfare": _fanfare, "gavel": _gavel, "drum": _
 R.GAIN.update({"jingle": .42, "fanfare": .4, "gavel": .65, "drum": .5, "click": .4, "static": .2, "beep": .3, "boink": .32,
                "down": .35, "clunk": .45, "tick": .2, "pop": .32})
 
-def setup(head, scene, q, events, flash=(), punch=None, shake=(), extra=None, badge=None, overlay=None, sfx=None, gain=None):
-    C.update(head=head, scene=scene, q=q, flash=set(flash), punch=punch or {}, shake=list(shake), extra=extra or {}, badge=badge, overlay=overlay)
+def setup(head, scene, q, events, flash=(), punch=None, shake=(), extra=None, badge=None, overlay=None, sfx=None, gain=None, bg=None):
+    C.update(head=head, scene=scene, q=q, bg=bg, flash=set(flash), punch=punch or {}, shake=list(shake), extra=extra or {}, badge=badge, overlay=overlay)
     R.SFX.update(sfx or {}); R.GAIN.update(gain or {}); R.EVENTS.clear(); R.EVENTS.update(events); R.HEAD = head; R.frame = frame
 
 def main():
