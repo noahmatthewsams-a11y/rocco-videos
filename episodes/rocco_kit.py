@@ -213,6 +213,18 @@ def frame(f, i):
     draw_caption(d, t)
     return img
 
+def zoom_beats(beats, amt=.12):
+    """Overlay for setup(overlay=...): a strong punch-in at extra moments inside long scenes, {scene: [seconds]}.
+    Use where retention_check.py flags a STATIC stretch and the scene has no other big change (since Ep. 20)."""
+    def ov(img, t, lt, i):
+        z = 1.
+        for e in beats.get(i, []):
+            if lt > e: z += amt * math.exp(-(lt - e) * 8)
+        if z < 1.002: return img
+        cw, ch = W / z, H / z
+        return img.transform((W, H), Image.EXTENT, (W / 2 - cw / 2, H / 2 - ch / 2, W / 2 + cw / 2, H / 2 + ch / 2), Image.BILINEAR)
+    return ov
+
 # ---------------- common sounds ----------------
 def _jingle():
     notes = [523, 659, 784, 1047]
