@@ -53,6 +53,11 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 | 17 | 2026-12-31 (Thu, scheduled) | How do fireworks draw a heart? | Satisfying Mode | House opener | 27.5 s | | | New Year's Eve. videos/ep17-firework-heart.mp4 · Buffer scheduled TT 6b282a631ade8fa540ba1414, IG 6b282a648a72b0de19070e28 |
 | 18 | 2027-01-01 (Fri, scheduled) | How does your watch see your heartbeat? (banana test) | Can It Pass? | House opener | 34.6 s | | | Asks the vote for Mon Jan 4. videos/ep18-banana-pulse.mp4 · Buffer scheduled TT 6b282a64c7a6e541bd5b4acc, IG 6b282a650a2e7b2b428ec403 |
 | 19 | 2027-01-02 (Sat, scheduled) | How does the referee's vanishing spray vanish? | POV: You're a ___ | House opener | 33.7 s | | | Soccer edge. First AI background plate (open-generative-ai, free local SD 1.5). videos/ep19-vanishing-spray.mp4 · Buffer scheduled TT 6b3083ddb240e18b873afc79, IG 6b3083de3b7750b7ea47ca95 |
+| 20 | 2027-01-04 (Mon, draft) | What does your hotel key card really know? | Myth Court | House opener | 34.8 s | | | Answers the Ep. 18 vote's first option (key card). Verdicts: card # "Not guilty"; phone "maybe", magnet "guilty". videos/ep20-hotel-key-card.mp4 · Buffer drafts TT 6b31652dff2c8162da82fa5b, IG 6b31652e099bea9d03299dff |
+| 21 | 2027-01-05 (Tue, draft) | How does Google Maps know there's traffic? (99-phone wagon) | POV: You're a ___ | House opener | 34.8 s | | | App + transport. Wagon only, the artist isn't drawn. videos/ep21-maps-traffic.mp4 · Buffer drafts TT 6b31652ecd21efd262b385e7, IG 6b31652e7b4f623d92922592 |
+| 22 | 2027-01-06 (Wed, draft) | How does stadium grass get its stripes? | Can It Pass? | House opener | 34.1 s | | | Soccer edge; UEFA band rule as the payoff. videos/ep22-pitch-stripes.mp4 · Buffer drafts TT 6b31652f65381f754b5516cd, IG 6b31652f099bea9d03299eac |
+| 23 | 2027-01-07 (Thu, draft) | How does Shazam know a song in seconds? | Inside Cam | House opener | 34.6 s | | | App secret; payoff: it can't match humming. videos/ep23-song-id.mp4 · Buffer drafts TT 6b316530463a1e3678853718, IG 6b316530463a1e367885371b |
+| 24 | 2027-01-08 (Fri, draft) | How do trains turn with no steering? (coned wheels) | POV: You're a ___ | House opener | 34.8 s | | | Transport. Asks the vote for Mon Jan 11. videos/ep24-train-wheels.mp4 · Buffer drafts TT 6b316531becfa98201985450, IG 6b31653165381f754b551749 |
 
 ## House opener
 - Topic question first ("Ever wondered how X actually ...?"), then an instant surprising proof within 3 s.
@@ -64,6 +69,7 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 - 2026-12-26: Noah added the open-generative-ai skill (plugin v1.2.0) and asked to up the game; Ep. 19 made as an extra soccer case; Noah approved it and it is scheduled for Sat Jan 2, 6:30 PM ET. The next weekly batch starts at Ep. 20. Free local AI plates take ~8–11 min each on 2 CPU cores; use one or two per episode at most.
 - Shared episode code: since Ep. 14, scripts import `episodes/rocco_kit.py` (house box, badge, faces, captions, camera, common sounds) and only draw their own scenes.
 - Voice tooling: `pip install kokoro` fails (spacy build), so narration uses kokoro-onnx (`voiceover_onnx.py`), same af_heart voice.
+- 2026-12-27 weekly run: Ep. 20–24 made for Mon Jan 4 – Fri Jan 8, saved in Buffer as drafts (6:30 PM ET) awaiting Noah's approval. Plan: episodes/week-2027-01-04-plan.md. Topics follow "What's working" (apps, transport, soccer); no Satisfying Mode. New kit helper `zoom_beats()` fixes STATIC flags in long scenes. Kokoro reads "UEFA" badly: say the competition name instead.
 
 ## Viewer votes / requests
 - Ep. 3 vote: crosswalk button vs elevator "door close" button (count comments after posting).
@@ -73,6 +79,8 @@ Keep one copy of this file per channel in the working folder (`channel-bible.md`
 - Ep. 13 vote (posts Fri Dec 25; answer Mon Dec 28): self-checkout scale vs hotel key card (count comments after posting).
   - Answered by Ep. 14 (Mon Dec 28, self-checkout). Built before Ep. 13 posted, so it took the option teased first; hotel key card moved into the next vote.
 - Ep. 18 vote (posts Fri Jan 1; answer Mon Jan 4): hotel key card vs noise-cancelling headphones (count comments after posting). No post had a comment as of Dec 20, so don't say "you voted" unless comments show it.
+  - Answered by Ep. 20 (Mon Jan 4, hotel key card). Built Dec 27, before Ep. 18 posted, so it took the option teased first; headphones moved into the next vote.
+- Ep. 24 vote (posts Fri Jan 8; answer Mon Jan 11): noise-cancelling headphones vs the tiny hole in plane windows (count comments after posting). Instagram captions this week also end on a debate prompt ("Genius or chaos?") to test whether that gets comments where votes haven't.
 
 ## What's working (update weekly)
 - Double down on: soccer and transport (goal line 1,340 IG / 1,049 TT; snowy pitch 1,380 IG; UPS 1,282 IG / 462 TT) and app/game secrets (Krillion 1,491 IG / 1,104 TT). Most other topics: 100–400. Average watch time 6–19 s, so hook and first 5 s carry the video (as of Dec 26).

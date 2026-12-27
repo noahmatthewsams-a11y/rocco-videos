@@ -17,7 +17,7 @@ Starting leads only. **Every angle below is unverified until `fact-check` confir
 | Fake-bill detection in machines | Magnetic ink, UV and size sensors | Can It Pass? | Money, sequel to the coin video |
 | Airport baggage sorting | Barcode/RFID tag read → sorter routes the bag | POV: You're a suitcase | Lost-luggage anxiety |
 | Barcodes | How the stripes encode digits and the check digit catches typos | Can It Pass? | Seen daily, never understood |
-| Song-ID apps | Audio "fingerprints" matched against a database | Inside Cam | Magic feeling; ties to Rocco's fingerprint theme |
+| ~~Song-ID apps~~ (Ep. 23) | Audio "fingerprints" matched against a database | Inside Cam | Magic feeling; ties to Rocco's fingerprint theme |
 | Smoke detectors | Some contain a tiny radioactive source (ionization type) | Myth Court | Shock fact, safety |
 | Noise-cancelling headphones | Playing "anti-sound" waves | Satisfying Mode | Visual wave animation |
 | Microwave ovens | Water molecules flipping; the metal mesh in the door window | Inside Cam | Everyone owns one |
@@ -29,7 +29,11 @@ Starting leads only. **Every angle below is unverified until `fact-check` confir
 | Vending machine "stuck snack" | Spiral coils and drop sensors that refund or retry | Can It Pass? | Universal frustration |
 | Escalator handrails | Why the rail can run at a different speed from the steps | Myth Court | Testable |
 | Phone face unlock | Infrared dot projector maps your face | Inside Cam | Everyone uses it |
-| Hotel key cards | What's actually stored on the card | Myth Court | Privacy myth to bust |
+| ~~Hotel key cards~~ (Ep. 20) | What's actually stored on the card | Myth Court | Privacy myth to bust |
+
+| Airplane window "breather" hole | The tiny hole balances pressure so the outer pane takes the load | Myth Court | Everyone has seen it; Ep. 24 vote option |
+| Stadium grass stripes → ~~used~~ (Ep. 22) | Same grass bent two ways; UEFA sets the band widths | Can It Pass? | Soccer edge |
+| Train wheels → ~~used~~ (Ep. 24) | Coned wheels on a solid axle steer the train | POV | Transport |
 
 ## Adding new leads
 When `viral-idea-research` finds a strong lead that isn't used this week, add it here with its angle and the source to verify.
