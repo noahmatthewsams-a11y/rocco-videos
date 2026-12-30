@@ -206,10 +206,11 @@ def frame(f, i):
     if C["overlay"]: img = C["overlay"](img, t, lt, i)
     if i in C["flash"] and lt < .1: img = Image.blend(img, Image.new("RGB", (W, H), (255, 255, 255)), .5 * (1 - lt / .1))
     d = ImageDraw.Draw(img)
-    if i == 0: house_box(d, t, 1.0)
+    if i == 0:
+        if C.get("house", True): house_box(d, t, 1.0)
     else:
         if C["head"][i]: draw_header(d, C["head"][i], lt)
-        if i == last: house_box(d, 0, seg(lt, dur - .55, dur - .25))
+        if i == last and C.get("house", True): house_box(d, 0, seg(lt, dur - .55, dur - .25))
     draw_caption(d, t)
     return img
 
@@ -251,8 +252,9 @@ R.SFX.update({"jingle": _jingle, "fanfare": _fanfare, "gavel": _gavel, "drum": _
 R.GAIN.update({"jingle": .42, "fanfare": .4, "gavel": .65, "drum": .5, "click": .4, "static": .2, "beep": .3, "boink": .32,
                "down": .35, "clunk": .45, "tick": .2, "pop": .32})
 
-def setup(head, scene, q, events, flash=(), punch=None, shake=(), extra=None, badge=None, overlay=None, sfx=None, gain=None, bg=None):
-    C.update(head=head, scene=scene, q=q, bg=bg, flash=set(flash), punch=punch or {}, shake=list(shake), extra=extra or {}, badge=badge, overlay=overlay)
+def setup(head, scene, q, events, flash=(), punch=None, shake=(), extra=None, badge=None, overlay=None, sfx=None, gain=None, bg=None, house=True):
+    """house=False drops the yellow question box on frame 0 and at the loop (the v2 format, since Ep. 20 v2)."""
+    C.update(house=house, head=head, scene=scene, q=q, bg=bg, flash=set(flash), punch=punch or {}, shake=list(shake), extra=extra or {}, badge=badge, overlay=overlay)
     R.SFX.update(sfx or {}); R.GAIN.update(gain or {}); R.EVENTS.clear(); R.EVENTS.update(events); R.HEAD = head; R.frame = frame
 
 def main():
