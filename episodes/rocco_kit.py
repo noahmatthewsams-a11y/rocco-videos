@@ -226,6 +226,18 @@ def zoom_beats(beats, amt=.12):
         return img.transform((W, H), Image.EXTENT, (W / 2 - cw / 2, H / 2 - ch / 2, W / 2 + cw / 2, H / 2 + ch / 2), Image.BILINEAR)
     return ov
 
+def big(d, txt, y, sz, col, s=1., stroke=9, wob=0., t=0.):
+    """v2 format: big kinetic word(s) instead of header pills. wob > 0 makes it shake."""
+    if s > .05: label(d, txt, 540 + wob * 8 * math.sin(t * 47), y + wob * 6 * math.cos(t * 39), sz * s, col, stroke)
+
+def yes_no(d, lt, prompt="COMMENT"):
+    """v2 format closer: pulsing YES / NO buttons pointing to the comments."""
+    for k, (x, txt, col) in enumerate(((300, "YES", GREEN), (780, "NO", RED))):
+        s = pop(lt, k * .2) * (1 + .06 * math.sin(lt * 10 + k * 3))
+        if s > .05: rrect(d, x - 190 * s, 760 - 120 * s, x + 190 * s, 760 + 120 * s, 40, fill=mix(PANEL, col, .35), outline=col, w=10); label(d, txt, x, 760, 110 * s, WHITE, 8)
+    for k in range(2): arrowhead(d, 300 + k * 480, 1000 + 24 * math.sin(lt * 12 + k), math.pi / 2, 60, ACC)
+    label(d, prompt, 540, 1120, 70, ACC, 7)
+
 # ---------------- common sounds ----------------
 def _jingle():
     notes = [523, 659, 784, 1047]
@@ -246,10 +258,14 @@ def _click():
     return np.concatenate([a, np.zeros(int(.02 * SR)), R.tone(1800, .04, .01) * .5])
 def _static():
     n = int(.3 * SR); return np.random.default_rng(3).uniform(-1, 1, n) * np.linspace(1, 0, n) * .5
-R.SFX.update({"jingle": _jingle, "fanfare": _fanfare, "gavel": _gavel, "drum": _drum, "click": _click, "static": _static,
+def _scratch():
+    n = int(.35 * SR); tt = np.arange(n) / SR; f = 600 - 1400 * np.sin(np.pi * tt / .35)
+    return R.onepole(np.sin(2 * np.pi * np.cumsum(np.abs(f) + 80) / SR) * .5 + R.noise(.35, .3)[:n] * .3, .3) * np.minimum(1, (0.35 - tt) / .05)
+def _vboom(): return R.sweep(70, 38, 1.0, .5) * 1.3 + np.pad(R.onepole(R.noise(.08, .03), .3) * .4, (0, int(1.0 * SR) - int(.08 * SR)))
+R.SFX.update({"scratch": _scratch, "vboom": _vboom, "jingle": _jingle, "fanfare": _fanfare, "gavel": _gavel, "drum": _drum, "click": _click, "static": _static,
               "beep": lambda: R.tone(1400, .12, .08) * .6, "boink": lambda: R.sweep(300, 900, .18, .1) * .7,
               "down": lambda: R.sweep(700, 90, .35, .3) * .6, "clunk": lambda: R.sweep(200, 80, .12, .05)})
-R.GAIN.update({"jingle": .42, "fanfare": .4, "gavel": .65, "drum": .5, "click": .4, "static": .2, "beep": .3, "boink": .32,
+R.GAIN.update({"scratch": .35, "vboom": .55, "jingle": .42, "fanfare": .4, "gavel": .65, "drum": .5, "click": .4, "static": .2, "beep": .3, "boink": .32,
                "down": .35, "clunk": .45, "tick": .2, "pop": .32})
 
 def setup(head, scene, q, events, flash=(), punch=None, shake=(), extra=None, badge=None, overlay=None, sfx=None, gain=None, bg=None, house=True):

@@ -1,0 +1,9 @@
+Stadium grass is lying to you.
+Watch. Walk to the other end. <<0.3>>
+Flipped. <<0.3>>
+Same grass. Zero paint.
+A heavy roller bends the blades one way, then back.
+Bent toward you? Dark. Away? Light.
+Champions League rules? Straight lines only. No circles.
+Could you mow this? Yes or no.
+Case cracked.
