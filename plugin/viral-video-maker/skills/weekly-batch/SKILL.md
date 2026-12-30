@@ -12,6 +12,18 @@ Produce a week of videos with this plugin and line them up in Buffer. Every vide
 - If no bible exists yet, create it from `${CLAUDE_PLUGIN_ROOT}/skills/make-short/references/channel-bible-template.md`, keeping these channel facts: host **Inspector Rocco** (gray cartoon raccoon, yellow hard hat), catchphrase "Case cracked.", series tag #RoccoInvestigates, voice Kokoro `af_heart` at speed 1.1 (pause 0.08).
 - Read the bible's episode log, viewer votes and "What's working" before planning.
 
+## 0.5 Check what's working (required, before planning anything)
+Noah's standing instruction (Dec 30): check the videos to see what's working before making more, and stop making boring content.
+1. Pull every sent post with Buffer `list_posts` (`status: ["sent"]`, `includeMetrics: true`, `first: 100`, page through all of them) and save the raw result to a JSON file.
+2. Add any newly posted episode to `episodes/episode_meta.json` (category, format, short title), then run `python3 tools/scoreboard.py <that json>`. It rewrites `episodes/scoreboard.md`: every episode ranked by views, with watch % (average watched / length), shares, comments and a WINNER / average / dud verdict, plus averages by category and by format.
+3. Read it and write 3 lines at the top of the week's plan: what won, what flopped, what changes this week because of it. Copy what the winners share (topic category, hook style, format); drop categories and formats whose episodes were duds. Commit the updated scoreboard.
+4. Also look at what's trending right now (`viral-video-research` / `viral-idea-research`), and prefer topics where a trend overlaps a winning category.
+
+## The "would a scroller stop?" rule (overrides the house opener and any older rule)
+- Never pick a topic just because it's a neat fact about an everyday object. Pick it only if frame 1 can show something ridiculous, surprising or funny happening to Rocco, and the spoken hook is a bold claim (under 10 words), not a question like "Ever wondered how…".
+- Format v2 (see the bible): no yellow question box, 15–25 s, 40–60 words, Rocco is the character the story happens to, big kinetic words, a cut about every second, end on a one-word comment prompt (yes/no). Brain rot energy is fine; facts stay true and checked.
+- If an idea can't pass this rule, drop it, even if it's in the idea bank.
+
 ## 1. Plan the week (5 episodes unless the user says otherwise)
 - Episode 1 of the week answers last week's viewer vote (the bible records it). If there were no votes, pick the option that was teased.
 - Pick the other 4 with `viral-idea-research` (and `viral-video-research` if it works); every pick must pass the interest gate with a strong angle line. Use `idea-bank.md` leads when research is thin. No two episodes in the week about the same kind of thing. Rotate segments so no segment appears 3 times in a row across the log; include at least 3 different segments in the week.
